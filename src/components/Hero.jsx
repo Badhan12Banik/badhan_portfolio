@@ -16,9 +16,12 @@ export default function Hero() {
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="mt-4 text-lg md:text-xl text-slate-700 max-w-3xl mx-auto">
           Full-Stack Developer | Java Developer | Problem Solver
         </motion.p>
+         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="mt-4 text-lg md:text-xl text-slate-700 max-w-3xl mx-auto">
+          “Placed at Prodapt — ready to evolve from a learner to a contributor in the IT industry.”
+        </motion.p>
 
         <div className="mt-8 flex justify-center gap-4">
-          <a href="/final.pdf" target="_blank" rel="noreferrer" className="btn btn-primary">
+          <a href="/Resumec.pdf" target="_blank" rel="noreferrer" className="btn btn-primary">
             View Resume
           </a>
           <a href="#projects" className="btn border border-[var(--primary)] text-[var(--primary)] hover:bg-[var(--primary)] hover:text-white transition">
